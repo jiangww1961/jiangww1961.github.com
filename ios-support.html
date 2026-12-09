@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>技术支持 · 这历史“不靠谱”</title>
+<meta name="description" content="这历史“不靠谱” App Store 技术支持：应用介绍、常见问题、隐私说明与联系邮箱。">
+<style>
+  :root {
+    --paper: #F7F4EE;
+    --ink: #21383A;
+    --teal: #0D414F;
+    --teal-mid: #176E70;
+    --coral: #C4704A;
+    --muted: #606E70;
+    --card: #FFFFFF;
+    --line: #E4E6E0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC",
+      "Microsoft YaHei", -apple-system, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.75;
+  }
+  .hero {
+    background:
+      radial-gradient(ellipse 80% 60% at 90% 0%, rgba(196, 112, 74, 0.28), transparent 55%),
+      linear-gradient(160deg, var(--teal) 0%, #0A333C 55%, #0F5658 100%);
+    color: #F7F1E6;
+    padding: 64px 20px 56px;
+    text-align: center;
+  }
+  .hero .icon {
+    width: 88px; height: 88px; border-radius: 22px;
+    background: #0A2E36; margin: 0 auto 18px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 44px; font-weight: 800; color: #E8C9A0;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
+    border: 1px solid rgba(232, 201, 160, 0.35);
+  }
+  .hero h1 { font-size: 30px; font-weight: 700; letter-spacing: 1px; }
+  .hero .tagline {
+    margin-top: 8px; font-size: 17px; font-weight: 600; color: #E8C9A0;
+  }
+  .hero p { margin-top: 10px; font-size: 15px; opacity: 0.9; }
+  main { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+  section { margin-bottom: 40px; }
+  h2 {
+    font-size: 20px; font-weight: 700; margin-bottom: 16px;
+    padding-left: 12px; border-left: 4px solid var(--teal-mid);
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 22px 24px; margin-bottom: 14px;
+  }
+  .card p { font-size: 15px; color: var(--muted); }
+  .card p + p { margin-top: 8px; }
+  .card b { color: var(--ink); font-weight: 600; }
+  .card a { color: var(--teal-mid); }
+  details {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 20px; margin-bottom: 10px;
+  }
+  details summary {
+    font-size: 15px; font-weight: 600; cursor: pointer; color: var(--ink);
+    list-style: none; display: flex; justify-content: space-between; align-items: center;
+    gap: 12px;
+  }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after { content: "+"; font-size: 20px; color: var(--teal-mid); font-weight: 400; }
+  details[open] summary::after { content: "−"; }
+  details p { margin-top: 10px; font-size: 15px; color: var(--muted); }
+  details a { color: var(--teal-mid); }
+  ul.plain { list-style: none; }
+  ul.plain li {
+    font-size: 15px; color: var(--muted); padding: 6px 0 6px 22px; position: relative;
+  }
+  ul.plain li::before {
+    content: ""; position: absolute; left: 4px; top: 15px;
+    width: 7px; height: 7px; border-radius: 50%; background: var(--teal-mid);
+  }
+  .mail-box {
+    text-align: center; padding: 28px 20px;
+  }
+  .mail-box a.mail {
+    display: inline-block; margin-top: 8px; padding: 12px 22px;
+    background: var(--teal); color: #F7F1E6; text-decoration: none;
+    border-radius: 10px; font-size: 16px; font-weight: 600;
+  }
+  .mail-box a.mail:hover { background: var(--teal-mid); }
+  .mail-box .hint {
+    margin-top: 16px; font-size: 14px; color: var(--muted); text-align: left;
+  }
+  footer {
+    text-align: center; font-size: 13px; color: var(--muted);
+    padding: 24px 20px 40px; border-top: 1px solid var(--line);
+  }
+  footer strong { color: var(--ink); }
+  footer a { color: var(--teal-mid); }
+  @media (max-width: 480px) {
+    .hero { padding: 48px 16px 44px; }
+    .hero h1 { font-size: 26px; }
+    main { padding: 28px 16px 48px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="icon" aria-hidden="true">史</div>
+  <h1>这历史“不靠谱”</h1>
+  <p class="tagline">史料说话，纠正流传甚广的历史误解</p>
+  <p>App Store 技术支持 · 纯离线 · 无需账号</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>应用介绍</h2>
+    <div class="card">
+      <p>“纣王真的那么残暴吗？”“焚书坑儒烧的是什么书？”——那些流传很广的历史说法，未必靠得住。本应用以《史记》《资治通鉴》与二十四史等史料为起点，重新审视熟悉的“历史常识”，带你看清哪些是事实、哪些是推断、哪些至今仍有争议。</p>
+      <p>每篇文章给出<b>“证据判断”</b>：多来源支持 / 部分支持 / 存在争议 / 证据不足 / 与史料不符，并附史料原文与参考文献。应用为<b>完全离线的单机版</b>：所有文章随安装包发布，无需网络、无需注册账号，无广告、无第三方统计。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>常见问题</h2>
+
+    <details>
+      <summary>应用需要联网或注册吗？</summary>
+      <p>不需要。所有文章与图片均内置在安装包中，飞行模式下可完整使用。应用不连接任何服务器，也没有任何账号体系。</p>
+    </details>
+
+    <details>
+      <summary>为什么安装包比较大？</summary>
+      <p>文章、通史与配图都内置在安装包中，以便完全离线阅读。内容均在本机运行，不会消耗流量。</p>
+    </details>
+
+    <details>
+      <summary>“证据判断”是怎么得出的？</summary>
+      <p>这是编辑部根据文中所列史料作出的判断。每篇文章末尾列出“史料与参考文献”，欢迎对照原文自行思考。发现错误请通过下方邮箱反馈。</p>
+    </details>
+
+    <details>
+      <summary>收藏和阅读记录会同步到其他设备吗？</summary>
+      <p>不会。收藏、阅读历史、搜索记录与阅读设置只保存在当前设备的应用沙箱内。卸载应用会删除这些数据；也可在「我的 → 字体与主题」中手动清除。</p>
+    </details>
+
+    <details>
+      <summary>会有新内容吗？</summary>
+      <p>会。新增文章与内容勘误将通过 App 版本更新发布，请在 App Store 保持更新。</p>
+    </details>
+
+    <details>
+      <summary>如何查看 App 版本号？</summary>
+      <p>打开应用，进入「我的」页面，底部可见当前版本号。反馈问题时请一并注明设备型号与 iOS 版本。</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>隐私说明</h2>
+    <div class="card">
+      <ul class="plain">
+        <li>不需要注册账号，不连接任何服务器，不包含广告与第三方统计 SDK</li>
+        <li>不收集、不上传、不分享您的任何个人信息</li>
+        <li>首次启动会展示隐私政策，须您同意后方可使用</li>
+        <li>收藏、阅读历史、搜索记录与阅读设置仅保存在设备本地</li>
+        <li>分享与复制在本机完成，交由系统分享面板或剪贴板处理</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p>完整隐私政策请见：<a href="ios-privacy.html">隐私政策全文</a>。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>版权说明</h2>
+    <div class="card">
+      <p>应用内文章文字由编辑部撰写，版权归开发者所有，分享时请保留出处「这历史“不靠谱”」。引用的古籍原文属于公有领域；现代研究成果均在文中注明，版权归原作者所有。封面图片仅使用已获授权或属于公有领域的素材。中文字体使用 Noto Sans SC，依据 SIL Open Font License 1.1 授权。</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>联系我们</h2>
+    <div class="card mail-box">
+      <p>使用中遇到问题、发现内容错误，或有任何建议，欢迎发邮件。我们通常在 1–3 个工作日内回复。</p>
+      <a class="mail" href="mailto:RobynBedgood4800@outlook.com?subject=%E3%80%90%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81%E3%80%91%E8%BF%99%E5%8E%86%E5%8F%B2%E4%B8%8D%E9%9D%A0%E8%B0%B1">RobynBedgood4800@outlook.com</a>
+      <div class="hint">
+        <ul class="plain">
+          <li>技术问题请注明：设备型号、iOS 版本、App 版本；有截图更佳。</li>
+          <li>内容勘误请注明：文章标题、有误之处，以及您依据的史料出处。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <strong>这历史“不靠谱”</strong> · iOS · 版本 1.0.0<br>
+  <a href="ios-privacy.html">隐私政策</a> ·
+  技术支持：<a href="mailto:RobynBedgood4800@outlook.com">RobynBedgood4800@outlook.com</a>
+</footer>
+
+</body>
+</html>
