@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="心里有数技术支持。了解如何记录上次时间、管理日程与提醒、同步 iCloud、恢复备份，或通过邮件联系我们。">
+<title>心里有数 · 技术支持</title>
+<link rel="icon" type="image/png" href="assets/brand.png">
+<link rel="stylesheet" href="style.css">
+<script>try { const mode = localStorage.getItem('mind-support-theme'); if (mode === 'light' || mode === 'dark') document.documentElement.dataset.theme = mode } catch {}</script>
+</head>
+<body id="top">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 13.8A9 9 0 0 1 10.2 3.2 9 9 0 1 0 20.8 13.8Z"/><path d="M17 2v6m-3-3h6"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1.1 6.6M3 4.7V10h5.2M12 7v5l3.2 2"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M10 4a2 2 0 0 1 4 0M5.5 10a6.5 6.5 0 0 1 13 0c0 5 2.5 5 2.5 7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1c0-2 2.5-2 2.5-7ZM10 21q2 2 4 0"/></symbol>
+<symbol id="cloud" viewBox="0 0 24 24"><path d="M6.2 19a5 5 0 0 1-.9-9.9 6.3 6.3 0 0 1 12.4-1A5.5 5.5 0 0 1 17.5 19Z"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13.5 4H8m4 0h.5m4 0h.5m-9.5 3.5H8m4 0h.5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12 2.8 2.8 5.9-6"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+<symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a1.7 1.7 0 0 0-2-1.5H5a2.5 2.5 0 0 0-2.5 2.5v8a2 2 0 0 0 2 2H5"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/brand.png" width="40" height="40" alt="">心里有数</a>
+    <nav aria-label="网站导航">
+      <a href="#faq">常见问题</a><a href="#contact">联系支持</a>
+      <span class="split"></span>
+      <button id="theme" hidden aria-label="切换外观"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap intro">
+      <div class="kicker">技术支持</div>
+      <h1 id="title">有什么可以帮你？</h1>
+      <div class="lookup" hidden>
+        <form role="search" id="search-form">
+          <svg aria-hidden="true"><use href="#search"/></svg>
+          <input id="query" type="search" aria-label="搜索常见问题" placeholder="搜索问题或关键词" autocomplete="off" enterkeyhint="search" maxlength="100" aria-controls="questions">
+          <kbd aria-hidden="true">/</kbd>
+          <button type="button" id="clear" aria-label="清空搜索" hidden><svg aria-hidden="true"><use href="#cross"/></svg></button>
+        </form>
+        <div class="suggest"><span>热门搜索</span><button data-query="通知提醒">通知提醒</button><button data-query="iCloud">iCloud 同步</button><button data-query="小组件">小组件</button></div>
+      </div>
+      <noscript><p>浏览下方的常见问题，或<a href="#contact">通过邮件联系我们</a>。</p></noscript>
+    </div>
+  </section>
+  <div class="wrap layout">
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="section-head"><h2 id="faq-title">常见问题</h2><span id="count" role="status"></span></div>
+      <div id="filters" role="group" aria-label="按主题查看" hidden>
+        <button aria-pressed="true" data-group="all">全部</button><button aria-pressed="false" data-group="record">记录<span>与日程</span></button><button aria-pressed="false" data-group="alert"><span>通知</span>提醒</button><button aria-pressed="false" data-group="sync">同步与备份</button><button aria-pressed="false" data-group="other">更多<span>功能</span></button>
+      </div>
+      <div id="questions">
+        <details data-topic="record" data-tags="上次是什么时候 刚做了 怎么用 记录 历史 补记 撤销">
+          <summary><svg class="violet" aria-hidden="true"><use href="#clock"/></svg>如何记录「上次是什么时候」？</summary>
+          <div><p>首次打开时，选择「理发」或「换床单被套」等常用事项。已有记录时，点首页右下角加号，选择「上次」，填入名称并保存。</p><p>刚完成一次就点「刚做了」。如果想记下之前发生的事，点开事项，选「补录」并设置实际日期。误点后可在底部提示中点「撤销」。</p></div>
+        </details>
+        <details data-topic="alert" data-tags="通知提醒 事项提醒 收不到 没有通知 不提醒 权限 关掉 关闭 不响">
+          <summary><svg class="amber" aria-hidden="true"><use href="#bell"/></svg>为什么没有收到事项提醒？</summary>
+          <div><ol><li>点首页右上角齿轮进入「我的」，打开「事项提醒」。</li><li>在设备的「设置 → 通知 → 心里有数」中允许通知，检查专注模式和通知摘要是否影响送达。</li><li>打开事项详情，查看下次提醒时间。若没有排期，请编辑事项，确认已打开提醒并选了未来的提醒时间。</li></ol><p>过去的提醒不会补发。「上次」只记录间隔，不发送通知。「还在等」需要设置跟进间隔才会通知。</p></div>
+        </details>
+        <details data-topic="sync" data-tags="iCloud 同步 多设备 换机 云端 账户 容器不可用 数据迁移">
+          <summary><svg class="blue" aria-hidden="true"><use href="#cloud"/></svg>如何在多台设备间同步数据？</summary>
+          <div><p>确认两台设备登录同一 Apple 账户，分别打开「我的 → iCloud 同步 → 同步此设备」。首次同步会合并记录，请保留两端已有的数据。</p><p>如果没有看到最新记录，请联网后在原设备点「立即同步」，再到另一台设备重试。若持续提示「容器不可用」，请保留本机数据，记下提示内容并<a href="#contact">联系支持</a>。</p><p>删除操作也会同步。隐私锁、通知总开关、默认提醒时间、外观和首页排序需在每台设备上单独设置。</p></div>
+        </details>
+        <details data-topic="record" data-tags="提醒 一次性 不重复 该做了 还钱 有安排 固定时间 快到期了 还在等 分类 日程">
+          <summary><svg class="green" aria-hidden="true"><use href="#calendar"/></svg>一次性待办、重复任务和日程怎么选？</summary>
+          <div><p><strong>五天后还钱</strong>，选择「该做了」，设置执行日并保留「不重复」。完成后会自动归档。</p><p><strong>每 90 天清洗滤网</strong>，选择「该做了」并设置重复周期。下次执行日会从实际完成日开始计算。</p><p><strong>每周日早上八点上课</strong>，选择「有安排」，设置开始时间和每周重复的星期。日程按日历推进，无需打卡。</p><p>证件、保险和会员续期可用「快到期了」。等待退款或审批，可用「还在等」并设置跟进间隔。</p></div>
+        </details>
+        <details data-topic="other" data-tags="桌面小组件 添加 刷新 看不见 空白 锁定 widget">
+          <summary><svg class="violet" aria-hidden="true"><use href="#grid"/></svg>怎样添加或刷新桌面小组件？</summary>
+          <div><p>在 iOS 17 或更高版本上，先打开一次 App。长按主屏幕空白处，进入小组件添加界面，搜索「心里有数」。选择「生活提醒」查看近期事项，或选择「上次记录」快速记一次。</p><p>内容未更新时，打开「我的 → 桌面小组件」，点「刷新小组件」。如果看到锁定提示，请在 App 内查看内容。开启隐私锁时，小组件会隐藏详情。</p></div>
+        </details>
+        <details data-topic="sync" data-tags="导出 导入 换手机 恢复 数据与备份 JSON 合并 覆盖">
+          <summary><svg class="blue" aria-hidden="true"><use href="#save"/></svg>换手机前，如何备份和恢复记录？</summary>
+          <div><p>在旧设备上进入「我的 → 数据与备份」，导出 JSON 备份，存到自己可以访问的安全位置。备份包含明文记录，请勿把文件发给他人。</p><p>在新设备上从「数据与备份」中导入文件。已有新记录时，优先选择合并。「覆盖恢复」会替换当前数据，开启 iCloud 后也会同步这些更改。操作前请另存一份当前备份。</p></div>
+        </details>
+        <details data-topic="record" data-tags="上次 预估 下次时间 平均间隔 统计 历史记录 预测">
+          <summary><svg class="violet" aria-hidden="true"><use href="#clock"/></svg>为什么还没显示下次预估日期？</summary>
+          <div><p>在三个不同的日期记下同一件事后，详情页会按最近最多六次间隔的中位数，估算下一次日期。同一天记多次，计算间隔时只算一天。</p><p>如果估算日期已经过去，页面会显示通常间隔。预估只作参考，不会把事情标成逾期。</p></div>
+        </details>
+        <details data-topic="alert" data-tags="通知提醒 修改时间 提前提醒 早晨 9点 闹钟 声音">
+          <summary><svg class="amber" aria-hidden="true"><use href="#bell"/></svg>怎么更改提醒时间或提前收到通知？</summary>
+          <div><p>在「我的 → 提醒时间」调整默认时间，初始为上午 9 点。「该做了」还可以在编辑时单独设置时间。</p><p>编辑「快到期了」可以选择提前几天提醒。编辑「有安排」可选准时或提前提醒，最多设置五次，以日程开始时间为准。普通通知无法代替系统闹钟。</p></div>
+        </details>
+        <details data-topic="record" data-tags="首页 月历 今天 日历 未来七天 分类 排序 更远">
+          <summary><svg class="green" aria-hidden="true"><use href="#calendar"/></svg>如何查看月历或调整首页顺序？</summary>
+          <div><p>有事项后，点首页标题下的日期展开月历。左右滑动换月，点年月跳转，选择一天查看当天的事项。再次点标题下方的日期即可收起。</p><p>在「我的 → 首页排序」拖动模块，再点「保存排序」。时间概览固定在顶部。仅使用「上次」时，首页会隐藏时间概览。</p></div>
+        </details>
+        <details data-topic="other" data-tags="Siri 语音 捷径 快捷指令 小组件 重复记录">
+          <summary><svg class="green" aria-hidden="true"><use href="#check"/></svg>如何用 Siri 记录或查询上次时间？</summary>
+          <div><p>在 iOS 16 或更高版本上，先在「上次」里建好事项，再试着说「用心里有数记录理发」或「用心里有数查上次理发」。也可以在「快捷指令」中选择「记一次」或「查询上次时间」。</p><p>当天已记过时，快捷指令和小组件会跳过重复记录。要记多次，请在 App 中操作。开启隐私锁后，快捷指令会暂停读写。</p></div>
+        </details>
+        <details data-topic="other" data-tags="隐私锁 隐私保护 注册 本地 离线 面容 设备密码">
+          <summary><svg class="blue" aria-hidden="true"><use href="#lock"/></svg>需要注册吗？如何保护我的记录？</summary>
+          <div><p>无需注册，默认在本机保存记录，离线也能使用。只有主动打开 iCloud 同步后，App 才会通过该功能在设备间同步记录。</p><p>在「我的 → 隐私锁」开启后，访问 App 需要系统身份验证，通知和桌面小组件会隐藏详情。隐私锁不会为导出的备份文件额外加密。</p></div>
+        </details>
+      </div>
+      <div id="none" hidden><h3>没有找到匹配的问题</h3><p>试试更短的关键词，或<a href="#contact">联系技术支持</a>。</p><button id="reset">查看全部问题</button></div>
+    </section>
+    <aside id="contact" aria-labelledby="contact-title">
+      <div class="card">
+        <img src="assets/letter.svg" alt="" class="letter" width="120" height="93">
+        <h2 id="contact-title">联系技术支持</h2>
+        <p>没找到答案？欢迎给我们发邮件。</p>
+        <div class="address"><a id="address" href="mailto:RobynBedgood4800@outlook.com?subject=%E5%BF%83%E9%87%8C%E6%9C%89%E6%95%B0%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">RobynBedgood4800@outlook.com</a><button id="copy" hidden title="复制邮箱地址" aria-label="复制邮箱地址"><svg aria-hidden="true"><use href="#copy-icon"/></svg></button></div>
+        <div id="status" role="status"></div>
+        <a class="send" href="mailto:RobynBedgood4800@outlook.com?subject=%E5%BF%83%E9%87%8C%E6%9C%89%E6%95%B0%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81"><svg aria-hidden="true"><use href="#mail"/></svg>发送邮件</a>
+      </div>
+      <div class="tip">
+        <h3>反馈问题时</h3>
+        <p>请写明设备型号、系统版本、App 版本和问题出现前的操作。如果附上截图，请先遮住隐私信息。</p>
+        <p>请勿发送密码、验证码或完整备份文件。</p>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><span>心里有数  ·  记在这里，就不用一直记在心里。</span><a href="#top">返回顶部<svg aria-hidden="true"><use href="#up"/></svg></a></div></footer>
+<script src="support.js"></script>
+</body>
+</html>
