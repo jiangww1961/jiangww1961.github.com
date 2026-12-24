@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 400" fill="none">
+<defs>
+ <linearGradient id="edge"><stop stop-color="#418618"/><stop offset=".48" stop-color="#90d60e"/><stop offset=".52" stop-color="#53a50a"/><stop offset="1" stop-color="#146235"/></linearGradient>
+ <linearGradient id="top" x2="0" y2="1"><stop stop-color="#dfff82"/><stop offset="1" stop-color="#85ef0e"/></linearGradient>
+ <linearGradient id="slab" x2=".16" y2="1"><stop stop-color="#336bb7"/><stop offset="1" stop-color="#143678"/></linearGradient>
+ <linearGradient id="red" x2=".2" y2="1"><stop stop-color="#ff9096"/><stop offset=".4" stop-color="#ff4c72"/><stop offset="1" stop-color="#ca0b42"/></linearGradient>
+ <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#82fbff"/><stop offset="1" stop-color="#0070ff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#56eaff" stop-opacity=".8"/><stop offset="1" stop-color="#008fff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="landing"><stop stop-color="#f1ff38" stop-opacity=".8"/><stop offset="1" stop-color="#aaff21" stop-opacity="0"/></radialGradient>
+ <path id="surface" d="M-102 8Q-120 0-102-8L-17-48Q0-56 17-48L102-8Q120 0 102 8L17 48Q0 56-17 48Z"/>
+ <path id="side" d="M-111 0V22Q-111 26-102 30L-17 70Q0 78 17 70L102 30Q111 26 111 22V0Z"/>
+ <g id="step"><use xlink:href="#side" fill="#0a204f" stroke="#2364aa" stroke-width="2"/><use xlink:href="#surface" fill="url(#slab)" stroke="#4297fa" stroke-width="2"/><use xlink:href="#surface" transform="scale(.8)" stroke="#4389cb" stroke-width="1.6"/></g>
+ <g id="gem">
+  <ellipse rx="72" ry="72" fill="url(#glow)"/>
+  <path d="M0-38 35 0 0 38-35 0Z" fill="#103e92" stroke="#071d50" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M0-38 35 0 0 36-35 0Z" fill="url(#blue)" stroke="#8eeeff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M0-38-16-3-35 0Z" fill="#e2ffff"/><path d="M35 0 0 36 14-1Z" fill="#0042db"/>
+  <path d="M0-38 35 0 16-2Z" fill="#34e5ff"/><path d="M0-24 19-2 0 18-19-2Z" fill="white"/>
+ </g>
+ <path id="star" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12Z" fill="currentColor"/>
+</defs>
+<g stroke-linecap="round" transform="rotate(-15 305 180)">
+ <path d="M60 134H213M103 146H155M4 193H194M395 161H562M468 146H523M430 224H595" stroke="#2174df" stroke-width="3" opacity=".5"/>
+ <path d="M98 134H200M84 193H198M398 161H492M460 224H558" stroke="#37c7ff" stroke-width="3"/>
+ <path d="M50 207H110M440 206H519M148 116H181" stroke="#397aea" stroke-width="2"/>
+</g>
+<g opacity=".7">
+ <use xlink:href="#step" transform="translate(180 242) scale(.82)"/>
+ <use xlink:href="#step" transform="translate(434 240) scale(.82)"/>
+ <use xlink:href="#step" transform="translate(74 293) scale(.82)"/>
+ <use xlink:href="#step" transform="translate(531 294) scale(.82)"/>
+</g>
+<use xlink:href="#step" transform="translate(191 335) scale(.81)"/>
+<use xlink:href="#step" transform="translate(414 338) scale(.81)"/>
+<g transform="translate(462 282) scale(.72)">
+ <use xlink:href="#side" fill="#a2124d" stroke="#cb2157" stroke-width="3"/>
+ <use xlink:href="#surface" fill="url(#red)" stroke="#ffa6b1" stroke-width="3"/>
+ <path d="M-40-19 40 19M40-19-40 19" stroke="#850535" stroke-width="17" stroke-linecap="round"/>
+</g>
+<g transform="translate(142 279) scale(.68)">
+ <use xlink:href="#side" fill="#0344b1" stroke="#136fff" stroke-width="3"/>
+ <use xlink:href="#surface" fill="url(#blue)" stroke="#c9ffff" stroke-width="3"/>
+ <use xlink:href="#surface" transform="scale(.49)" fill="#18a5ff" stroke="white" stroke-width="8"/>
+</g>
+<ellipse cx="302" cy="305" rx="165" ry="93" fill="url(#landing)" opacity=".55"/>
+<g transform="translate(303 284) scale(1.15)">
+ <use xlink:href="#side" fill="url(#edge)" stroke="#6fdc36"/>
+ <use xlink:href="#surface" fill="url(#top)" stroke="#f3ffb3" stroke-width="3"/>
+ <ellipse rx="46" ry="23" fill="#429700" stroke="white" stroke-width="6"/>
+ <ellipse rx="37" ry="18" fill="#73c811"/>
+</g>
+<use xlink:href="#gem" transform="translate(111 134) rotate(-13) scale(.93)"/>
+<use xlink:href="#gem" transform="translate(505 97) rotate(14) scale(.65)"/>
+<use xlink:href="#star" x="156" y="69" color="#d1ff52"/>
+<use xlink:href="#star" x="553" y="191" color="#c4ff47"/>
+<use xlink:href="#star" transform="translate(441 66) scale(.65)" color="white"/>
+<use xlink:href="#star" transform="translate(41 211) scale(.55)" color="#71ecff"/>
+<use xlink:href="#star" transform="translate(448 227) scale(.55)" color="#fff"/>
+<use xlink:href="#star" transform="translate(117 255) scale(.58)" color="#fff"/>
+<use xlink:href="#star" transform="translate(215 309) scale(.9)" color="#fff"/>
+</svg>
